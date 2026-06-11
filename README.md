@@ -1,2 +1,18 @@
-# kratos
-Kratos is a simple 32-bit RISC-V CPU.
+# Kratos
+Kratos is a 32-bit RISC-V CPU which supports the RV32I ISA (v2.2).  
+
+## Vision
+The goal of this core is to create a small but functional CPU that  
+can be fully implemented on smaller FPGAs. The long term goal is  
+to design other peripherals around this CPU and to support other  
+extensions of the RISC-V architecture.
+
+## Development Milestones
+**6/9/2026**: Project was started.
+
+## TODO
+- Add exception handling
+
+## Resources
+https://docs.riscv.org/reference/isa/unpriv/rv-32-64g.html  
+https://docs.riscv.org/reference/isa/v20250508/_attachments/riscv-unprivileged.pdf
